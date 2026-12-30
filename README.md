@@ -1,6 +1,6 @@
 # Hi, I'm Evriza Ramadhan Maulana
 
-**Statistics Undergraduate** at **Institut Teknologi Sepuluh Nopember (ITS), Surabaya**, focused on statistical modeling, forecasting, machine learning, and data-driven automation. I also teach foundational programming and statistical computing as a Teaching Assistant and enjoy turning analytical concepts into reproducible code and practical workflows.
+**Statistics Undergraduate** at **Institut Teknologi Sepuluh Nopember (ITS), Surabaya**, focused on statistical modeling, forecasting, machine learning, and data-driven automation. I also teach foundational programming and computational statistics as a Teaching Assistant and enjoy turning analytical concepts into reproducible code and practical workflows.
 
 - **Portfolio Hub (Reports & Slides):** [Google Drive Portfolio](https://intip.in/PortfolioEvriza)
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana)
