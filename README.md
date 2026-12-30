@@ -25,7 +25,7 @@
 ## Teaching & Leadership
 
 - **Teaching Assistant — Computer Programming (C++):** Mentoring freshmen in algorithmic thinking and maintaining a 16-week structured Notion learning hub.
-- **Teaching Assistant — Statistical Computing (R & Python):** Facilitated lab sessions (including graduate-level bridging students) and curated 12 learning modules.
+- **Teaching Assistant — Computational Statistics (R & Python):** Facilitated lab sessions (including graduate-level bridging students) and curated 12 learning modules.
 - **Operations & Systems:** Built automated Google Sheets & Apps Script tracking tools for large-scale campus programs (`329` volunteers) and led end-to-end festival operations.
 
 ## Additional Repositories
