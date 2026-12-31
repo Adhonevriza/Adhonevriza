@@ -24,8 +24,8 @@
 
 ## Teaching & Leadership
 
-- **Teaching Assistant — Computer Programming (C++):** Mentored freshmen in algorithmic thinking and maintained a 16-week structured [Notion learning hub](https://its.id/m/ProkomD2026).
-- **Teaching Assistant — Computational Statistics (R & Python):** Facilitated lab sessions (including graduate-level bridging students) and curated 12 learning modules in [Notion](https://its.id/m/KomstatB2026).
+- **Teaching Assistant — Computer Programming (C++):** Mentored freshmen in algorithmic thinking and maintained structured 16-week modules in a [Notion learning hub](https://its.id/m/ProkomD2026).
+- **Teaching Assistant — Computational Statistics (R & Python):** Facilitated lab sessions (including graduate-level bridging students) and curated structured 16-week modules in a [Notion learning hub](https://its.id/m/KomstatB2026).
 - **Operations & Systems:** Built automated Google Sheets & Apps Script tracking tools for large-scale campus programs (`329` volunteers) and led end-to-end festival operations — see the [Spreadsheet Portfolio](https://drive.google.com/drive/folders/1AajVrSNLEd_zG_FuELzanG8HtK9uYlfp).
 
 ## Additional Repositories
