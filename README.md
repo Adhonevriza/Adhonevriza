@@ -2,7 +2,7 @@
 
 **Statistics Undergraduate** at **Institut Teknologi Sepuluh Nopember (ITS), Surabaya**, focused on statistical modeling, forecasting, machine learning, and data-driven automation. I also teach foundational programming and computational statistics as a Teaching Assistant and enjoy turning analytical concepts into reproducible code and practical workflows.
 
-- **Portfolio Hub (Reports & Slides):** [Google Drive Portfolio](https://intip.in/PortfolioEvriza)
+- **Portfolio & Case Studies:** [Notion Portfolio](https://alive-dewberry-9e9.notion.site/Hello-I-m-Evriza-Ramadhan-Maulana-4477c38148e0808d9f41ee785103ef6c)
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana)
 
 ## Tech Stack
